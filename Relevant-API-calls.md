@@ -36,6 +36,7 @@ Many of these are used to retrieve data to ID users:
 * serviceWorker
 * share (Experimental)
 * vibrate
+
 **Non Standard APIs (Mozilla)**
 * _buildID (Non-standard)_
 * _getUserMedia (Deprecated, Non-standard)_
