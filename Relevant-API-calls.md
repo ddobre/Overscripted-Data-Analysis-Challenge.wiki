@@ -7,7 +7,7 @@
 
 
 ***
-### [Navigator API calls](https://developer.mozilla.org/en-US/docs/Web/API/Navigator)
+### [Navigator API calls (Mozilla reference)](https://developer.mozilla.org/en-US/docs/Web/API/Navigator)
 Many of these are used to retrieve data to ID users:
 
 * activeVRDisplays (Experimental)
