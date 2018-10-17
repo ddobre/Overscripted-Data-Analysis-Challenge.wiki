@@ -14,7 +14,6 @@ Many of these are used to retrieve data to ID users:
 * activeVRDisplays (Experimental)
 * authentication
 * battery (Deprecated)
-* _buildID (Non-standard)_
 * connection (Experimental)
 * cookieEnabled	
 * credentials (Experimental)
@@ -23,23 +22,25 @@ Many of these are used to retrieve data to ID users:
 * geolocation
 * getBattery (Deprecated)
 * getGamepads Experimental
-* _getUserMedia (Deprecated, Non-standard)_
 * getVRDisplays (Experimental)
 * keyboard (Experimental)
 * locks (Experimental)
 * maxTouchPoints	
 * mediaCapabilities (Experimental)
 * mediaDevices	
-* _mediaSession (Experimental, Non-standard)_
-* _oscpu (Non-standard)_
 * permissions (Experimental)
 * presentation
-* _productSub (Non-standard)_
-* _registerContentHandler (Deprecated, Non-standard)_
 * registerProtocolHandler
 * requestMediaKeySystemAccess	
 * sendBeacon
 * serviceWorker
 * share (Experimental)
-* _vendorSub (Deprecated, Non-standard)_
 * vibrate
+**Non Standard APIs (Mozilla)**
+* _buildID (Non-standard)_
+* _getUserMedia (Deprecated, Non-standard)_
+* _mediaSession (Experimental, Non-standard)_
+* _oscpu (Non-standard)_
+* _productSub (Non-standard)_
+* _registerContentHandler (Deprecated, Non-standard)_
+* _vendorSub (Deprecated, Non-standard)_
