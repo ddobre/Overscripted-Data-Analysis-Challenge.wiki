@@ -1,3 +1,5 @@
+### [Mozilla Complete API List](https://developer.mozilla.org/en-US/docs/Web/API)
+***
 ### [Browserleaks](https://browserleaks.com/canvas)
 
 ...
