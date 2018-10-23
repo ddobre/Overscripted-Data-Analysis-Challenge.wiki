@@ -7,8 +7,10 @@ Goal is to enrich the current dataset with function names and symbols from javas
 
 ## Log and Notes
 (23.10.18)
+* Victor suggested to stick with [DOM Interfaces](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model), as everything else is likely not useful.
+  * Start with `HTMLCanvasElement` and `Window` first.
 * Grabbing JSON data from [Mozilla's Github](https://github.com/mdn/browser-compat-data/tree/master/api)
-  * Looking at `HTMLCanvasElement` and `Window` first; trying to read through the JSON files and obtain a list of methods and properties. 
+  * Trying to read through the JSON files and obtain a list of methods and properties. 
 
 ***
 (18.10.18)
