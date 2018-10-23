@@ -1,6 +1,6 @@
 ### [Mozilla DOM API List](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
 * List of APIs browser can work with.
-
+***
 ### [Browserleaks](https://browserleaks.com/canvas)
 
 ...
