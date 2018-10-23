@@ -1,4 +1,5 @@
 ### [Mozilla Complete API List](https://developer.mozilla.org/en-US/docs/Web/API)
+* Comprehensive list of API calls - will work with this to start.
 ***
 ### [Browserleaks](https://browserleaks.com/canvas)
 
@@ -11,7 +12,7 @@
 
 ***
 ### [Navigator API calls (Mozilla reference)](https://developer.mozilla.org/en-US/docs/Web/API/Navigator)
-Many of these are used to retrieve data to ID users:
+Used often in fingerprinting techniques; many of these are used to retrieve data to ID users:
 
 * activeVRDisplays (Experimental)
 * authentication
