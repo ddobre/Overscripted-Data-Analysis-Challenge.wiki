@@ -1,5 +1,12 @@
 ### [Mozilla DOM API List](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
+
 * List of APIs browser can work with.
+
+***
+### [Mozilla Github all API (in JSON format)](https://github.com/mdn/browser-compat-data/tree/master/api)
+
+* All of the Interfaces and their relevant properties, methods
+
 ***
 ### [Browserleaks](https://browserleaks.com/canvas)
 
