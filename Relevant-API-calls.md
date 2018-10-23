@@ -49,8 +49,8 @@ Used often in fingerprinting techniques; many of these are used to retrieve data
 * _registerContentHandler (Deprecated, Non-standard)_
 * _vendorSub (Deprecated, Non-standard)_
 
+***
 
 ### [Mozilla Complete API List](https://developer.mozilla.org/en-US/docs/Web/API)
-* ALL JavaScript APIs - too comprehensive. Not useful to use all of these. Limit scope to [DOM APIs](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
-.***
+* ALL JavaScript APIs - too comprehensive. Not useful to use all of these. Limit scope to [DOM APIs](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model).
 
