@@ -1,6 +1,6 @@
-### [Mozilla Complete API List](https://developer.mozilla.org/en-US/docs/Web/API)
-* Comprehensive list of API calls - will work with this to start.
-***
+### [Mozilla DOM API List](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
+* List of APIs browser can work with.
+
 ### [Browserleaks](https://browserleaks.com/canvas)
 
 ...
@@ -48,3 +48,9 @@ Used often in fingerprinting techniques; many of these are used to retrieve data
 * _productSub (Non-standard)_
 * _registerContentHandler (Deprecated, Non-standard)_
 * _vendorSub (Deprecated, Non-standard)_
+
+
+### [Mozilla Complete API List](https://developer.mozilla.org/en-US/docs/Web/API)
+* ALL JavaScript APIs - too comprehensive. Not useful to use all of these. Limit scope to [DOM APIs](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
+.***
+
