@@ -3,9 +3,15 @@ Goal is to enrich the current dataset with function names and symbols from javas
 * Extract API calls (symbols) related to fingerprinting/tracking.
 * Return their position within the tree in addition to the parent function making these API calls.
 
-1) [Relevant API calls](https://github.com/ddobre/Overscripted-Data-Analysis-Challenge/wiki/Relevant-API-calls)
+1) [Obtaining a machine readable symbol list](https://github.com/ddobre/Overscripted-Data-Analysis-Challenge/wiki/Pt-1:-Obtaining-a-machine-readable-symbol-list)
+2) [Traversing through javascript AST](https://github.com/ddobre/Overscripted-Data-Analysis-Challenge/wiki/Pt-2:-Traversing-through-a-javascript-AST)
 
 ## Log and Notes
+(01.11.18)
+* The basic symbol list generation was done last week (obtaining a machine readable symbol list). Now working on the actual symbol extraction from the JS AST.
+* Quickly tested to see if running through ~500 (vs 1) visitors per node would be problematic in terms of computation time - it isn't (runs in a few seconds)
+
+***
 (23.10.18)
 * Victor suggested to stick with [DOM Interfaces](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model), as everything else is likely not useful.
   * Start with `HTMLCanvasElement` and `Window` first.
